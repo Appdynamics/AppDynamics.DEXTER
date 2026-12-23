@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - name: Publish
         run: |
           dotnet publish -f netcoreapp3.1 AppDynamics.Dexter.Core.csproj -p:PublishProfile=Properties/PublishProfiles/linux-x64-framework-dependent.pubxml
